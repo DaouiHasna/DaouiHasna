@@ -21,7 +21,7 @@ class HasnaDaoui:
             "Web Application Security",
             "Defensive Security & Vulnerability Analysis"
         ]
-        self.looking_for  = "🔍 PFA Internship in Cybersecurity"
+        self.looking_for  = "🔍 PFE Internship in Cybersecurity"
 
     def say_hi(self):
         print("Passionate about breaking things ethically to build them safer! 🔐")
@@ -30,7 +30,7 @@ me = HasnaDaoui()
 me.say_hi()
 ```
 
-- 🔐 Currently working on **Secure Multi-Cloud Architecture (AWS & Google Cloud Platform)**
+- 🔐 Worked on **Secure Multi-Cloud Architecture (AWS & Google Cloud Platform)**
 - ☁️ Exploring **multi-cloud security architectures (AWS & GCP)**
 - 🏆 Competing in **CTF competitions** — defensive security & web challenges
 
