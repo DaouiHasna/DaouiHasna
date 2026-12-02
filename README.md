@@ -13,7 +13,7 @@
 class HasnaDaoui:
     def __init__(self):
         self.username     = "hasnadaoui"
-        self.role         = "Cybersecurity Engineering Student — 4th Year"
+        self.role         = "Cybersecurity Engineering Student — 5th Year"
 
         self.focus        = [
             "Network Attack Simulation & Detection",
